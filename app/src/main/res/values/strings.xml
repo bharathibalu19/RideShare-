@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">rideshare</string>
+    <string name="accept_ride">Accept Ride</string>
+
+</resources>
